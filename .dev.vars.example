@@ -1,0 +1,13 @@
+# Copy to .dev.vars. These values are non-secret.
+APP_ENV=mainnet
+DREAMDEX_HTTP_BASE_URL=https://api.dreamdex.io
+DREAMDEX_WS_URL=wss://api.dreamdex.io/v0/ws/public
+SOMNIA_CHAIN_ID=5031
+SOMNIA_RPC_URL=https://api.infra.mainnet.somnia.network/
+SOMNIA_EXPLORER_URL=https://explorer.somnia.network
+WHALE_FIXED_THRESHOLD_USDSO=10000
+RELATIVE_WHALE_PERCENTILE=0.99
+RELATIVE_WHALE_MIN_SAMPLE=100
+DATA_RETENTION_DAYS=90
+STALE_AFTER_SECONDS=120
+REST_FALLBACK_INTERVAL_SECONDS=10

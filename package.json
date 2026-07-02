@@ -1,0 +1,65 @@
+{
+  "name": "dreamdex-market-data",
+  "version": "1.0.0",
+  "description": "Independent, public, read-only DreamDex market data and analytics for Somnia.",
+  "private": true,
+  "license": "MIT",
+  "author": {
+    "name": "L RMN",
+    "url": "https://lrmn.wtf"
+  },
+  "homepage": "https://dreamdex-pulse.lrmn-dev.workers.dev",
+  "keywords": [
+    "dreamdex",
+    "somnia",
+    "market-data",
+    "analytics",
+    "cloudflare-workers",
+    "react",
+    "d1"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "overrides": {
+    "ws": "8.21.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "deploy": "npm run build && wrangler deploy",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "db:migrate:local": "wrangler d1 migrations apply dreamdex-pulse-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply dreamdex-pulse-db --remote"
+  },
+  "dependencies": {
+    "decimal.js-light": "2.5.1",
+    "lenis": "^1.3.18",
+    "lightweight-charts": "5.2.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "viem": "2.54.1",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.42.4",
+    "@cloudflare/vitest-pool-workers": "0.17.0",
+    "@cloudflare/workers-types": "4.20260702.1",
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.61.1",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.3",
+    "eslint": "10.6.0",
+    "node": "22.23.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.62.1",
+    "vite": "8.1.2",
+    "vitest": "4.1.9",
+    "wrangler": "4.106.0"
+  }
+}
